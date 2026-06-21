@@ -2,7 +2,7 @@
 
 ## 📌 Project Overview
 
-This project focuses on predicting house prices using Machine Learning techniques. The objective is to build regression models that estimate the price of a house based on various property features such as area, number of bedrooms, bathrooms, parking availability, air conditioning, furnishing status, and location-related factors.
+This project focuses on predicting house prices using Machine Learning techniques. The objective is to build regression models that estimate house prices based on various property features such as area, number of bedrooms, bathrooms, parking availability, air conditioning, furnishing status, and location-related factors.
 
 The project includes data exploration, preprocessing, visualization, model training, performance evaluation, and interpretation of results.
 
@@ -13,9 +13,9 @@ The project includes data exploration, preprocessing, visualization, model train
 * Analyze a real-world housing dataset.
 * Clean and preprocess the data.
 * Convert categorical data into numerical format.
-* Train Machine Learning regression models.
-* Compare model performance.
-* Identify the most important factors influencing house prices.
+* Train and compare multiple regression models.
+* Evaluate model performance using standard metrics.
+* Identify the most influential factors affecting house prices.
 * Visualize relationships between features and house prices.
 
 ---
@@ -68,20 +68,27 @@ The dataset contains **545 records** and **13 attributes** describing different 
 ### 2. Data Cleaning and Preprocessing
 
 * Removed duplicate records.
-* Handled categorical variables using One-Hot Encoding.
+* Handled missing values where necessary.
+* Converted categorical variables using One-Hot Encoding.
 * Prepared the dataset for machine learning models.
 
 ### 3. Model Building
 
-Two regression models were trained and evaluated:
+The dataset was split into **80% training data** and **20% testing data**.
+
+The following regression models were trained and evaluated:
 
 #### Linear Regression
 
-A simple and efficient algorithm that establishes a linear relationship between input features and house prices.
+A simple regression algorithm that models the relationship between input features and house prices using a linear equation.
 
 #### Random Forest Regressor
 
-An ensemble learning model that combines multiple decision trees to improve prediction accuracy.
+An ensemble learning algorithm that combines multiple decision trees to improve prediction accuracy.
+
+#### Gradient Boosting Regressor
+
+An advanced ensemble technique that builds models sequentially to reduce prediction errors and improve overall performance.
 
 ### 4. Model Evaluation
 
@@ -103,12 +110,13 @@ The following visualizations were created:
 
 ## 📈 Results
 
-| Model                   | R² Score |
-| ----------------------- | -------- |
-| Linear Regression       | ~0.65    |
-| Random Forest Regressor | ~0.61    |
+| Model                       | R² Score |
+| --------------------------- | -------- |
+| Linear Regression           | ~0.65    |
+| Random Forest Regressor     | ~0.61    |
+| Gradient Boosting Regressor | ~0.67    |
 
-**Linear Regression performed slightly better than Random Forest for this dataset.**
+**Gradient Boosting Regressor achieved the highest R² score and provided the best predictive performance for this dataset.**
 
 ---
 
@@ -116,16 +124,24 @@ The following visualizations were created:
 
 * Property area is the most influential factor affecting house prices.
 * Houses with more bathrooms generally have higher prices.
-* Air conditioning positively impacts house value.
-* Parking availability contributes to higher property prices.
+* Air conditioning and parking availability positively impact house value.
 * Houses located in preferred areas tend to be more expensive.
 * Modern amenities significantly influence pricing decisions.
+* Property size (area) showed the strongest relationship with house price.
 
 ---
 
 ## ✅ Conclusion
 
-This project demonstrates the application of Machine Learning in real estate price prediction. By analyzing housing data and training regression models, it was possible to predict house prices with reasonable accuracy. The findings highlight that property size, amenities, and location-related features play a significant role in determining house value.
+This project demonstrates the application of Machine Learning in house price prediction using a real-world housing dataset.
+
+Among the evaluated models, **Gradient Boosting Regressor achieved the highest R² score of approximately 0.67**, followed by **Linear Regression (0.65)** and **Random Forest Regressor (0.61)**.
+
+The analysis revealed that **area, bathrooms, air conditioning, parking availability, and number of stories** are the most important factors influencing house prices.
+
+Model performance is highly dependent on the dataset. Since the dataset contains **545 records and a limited number of features**, the predictive accuracy is constrained by the available information. Therefore, the obtained results reflect the characteristics and limitations of the dataset rather than issues with model implementation.
+
+These findings can help real estate businesses better estimate property values and focus on features that significantly influence pricing.
 
 ---
 
@@ -147,4 +163,4 @@ HousePricePredication_Navyasree.M/
 
 **Navyasree M**
 
-Machine Learning Mini Project – House Price Prediction
+Machine Learning Internship Project – House Price Prediction
